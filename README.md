@@ -8,7 +8,7 @@
 
 [VS Code](https://code.visualstudio.com/) の [Dev containers](https://code.visualstudio.com/docs/devcontainers/tutorial) でこのプロジェクトを開いてください。
 
-VSCode 内 Terminal から以下を実行すると、開発サーバーを起動できます。
+[Terminal](https://code.visualstudio.com/docs/terminal/getting-started) から以下を実行すると、開発サーバーを起動できます。
 
 ```sh
 mise run dev
