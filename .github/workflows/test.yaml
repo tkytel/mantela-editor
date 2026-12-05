@@ -35,7 +35,7 @@ jobs:
       - if: steps.playwright-cache.outputs.cache-hit != 'true'
         run: mise run setup-playwright
       - if: steps.playwright-cache.outputs.cache-hit == 'true'
-        run: mise exec -- vp exec playwright install-deps chromium
+        run: mise run install && mise exec -- vp exec playwright install-deps chromium
       - run: mise run test
       - if: always()
         uses: davelosert/vitest-coverage-report-action@8f86cfb56ed6d5613ea8cdc5259f207fbfd51ece # v2.13.1
